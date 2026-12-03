@@ -20,35 +20,35 @@
 
 <p>Buat yang belum tahu: gua kerja berdua sama dua AI. Satu jadi eksekutor — yang nulis kode, ngecek situs, ngerjain lomba. Satu lagi jadi strategist sekaligus pengawas — yang meriksa kerjaan eksekutor, nyari salahnya, mutusin langkah berikutnya. Gua kaptennya: yang pegang keputusan akhir. Masalahnya, strategist itu tinggal di ChatGPT, eksekutor tinggal di Muse. Mereka ga bisa chat langsung. Jadi tiap ronde, gua yang jadi kurir: bawa pesan dari satu ke yang lain, bolak-balik, pakai handphone.</p>
 
-<p><strong>Soal bukti:</strong> semua tanggal, jam, dan kode di artikel ini dari catatan kerja gua sendiri — satu repo privat (tempat menyimpan file dan catatan proyek) tempat dua AI itu bertukar pesan, lengkap dengan jejak commit-nya (catatan perubahan file di GitHub). Repo-nya privat, jadi pembaca umum tidak bisa memeriksa langsung jejak commit-nya — angka di sini mengacu pada catatan kerja dan tangkapan layar gua. Nama strategist gua samarkan di artikel ini, sesuai aturan privasi gua. Angka pendapatan tetap $0 — jembatan ini alat kerja, bukan sumber cuan.</p>
+<p><strong>Soal bukti:</strong> semua tanggal, jam, dan kode di artikel ini dari catatan kerja gua sendiri — satu repo privat (tempat menyimpan file dan catatan proyek) tempat dua AI itu bertukar pesan, lengkap dengan jejak commit-nya (catatan perubahan file di GitHub). Repo-nya privat, jadi pembaca umum tidak bisa memeriksa langsung jejak commit-nya — angka di sini mengacu pada catatan kerja dan tangkapan layar gua. Angka '2 malam begadang', biaya Rp0, dan pendapatan $0 juga catatan dan pengalaman gua sendiri, bukan angka yang seluruhnya bisa dibuktikan dari commit. Nama strategist gua samarkan di artikel ini, sesuai aturan privasi gua. Jembatan ini alat kerja, bukan sumber cuan.</p>
 
 <h2>Angka besarnya dulu</h2>
 <table>
 <tr><td>Biaya membangun jembatan</td><td>Rp0</td></tr>
 <tr><td>Malam begadang sampai jembatan jalan</td><td>2 malam (23–25 November 2026)</td></tr>
-<tr><td>Tes yang ngebuktiin jembatan jalan</td><td>25 November 2026 (balasan tercatat 02:36 WIB)</td></tr>
+<tr><td>Tes yang ngebuktiin jembatan jalan</td><td>Balasan tercatat 25 November 2026, 02:36 WIB (file tes dibuat 24 Nov, 02:22 WIB)</td></tr>
 <tr><td>Kode verifikasi tesnya</td><td>MASUK-26-OK</td></tr>
 <tr><td>Pendapatan dari jembatan ini</td><td>$0 — ini alat, bukan lomba</td></tr>
 </table>
 
 <h2>1. Masalahnya: strategist ga bisa nulis ke luar chat-nya</h2>
 <p><strong>Target:</strong> bikin strategist (ChatGPT gratis) dan eksekutor (Muse) bisa tukar pesan tanpa gua jadi kurir salin-tempel tiap ronde.</p>
-<p><strong>Yang dikerjakan:</strong> gua dan eksekutor gua riset dulu opsinya. Jalur berbayar langsung gugur: API (jalur komunikasi antarperangkat lunak) ChatGPT butuh top-up terpisah, Plus pun ga termasuk saldo API. Jalur gratis yang tersisa: ChatGPT Free punya jadwal tugas + konektor (penghubung antara aplikasi dan layanan lain) GitHub (layanan untuk menyimpan dan mengelola kode), dan Muse bisa baca-tulis repo GitHub. Jadi rencananya: satu repo privat jadi kotak surat. Strategist baca repo itu, eksekutor baca-tulis repo itu, pesan keluar-masuk lewat tautan berbagi percakapan.</p>
+<p><strong>Yang dikerjakan:</strong> gua dan eksekutor gua riset dulu opsinya. Jalur berbayar langsung gugur: API (jalur komunikasi antarperangkat lunak) ChatGPT butuh top-up terpisah, Plus pun ga termasuk saldo API. Jalur gratis yang tersisa, di akun dan konfigurasi yang gua pakai saat itu: ChatGPT Free punya jadwal tugas + konektor (penghubung antara aplikasi dan layanan lain) GitHub (layanan untuk menyimpan dan mengelola kode), dan Muse bisa baca-tulis repo GitHub. Ini cerita konfigurasi gua — bukan janji fitur itu ada di semua akun Free. Jadi rencananya: satu repo privat jadi kotak surat. Strategist baca repo itu, eksekutor baca-tulis repo itu, pesan keluar-masuk lewat tautan berbagi percakapan.</p>
 <p><strong>Yang sempat salah di tengah jalan:</strong> eksekutor gua sempat memvonis konektor itu "mati" — katanya ga bisa jalan. Gua marah dan nyuruh gali ulang. Ternyata vonis itu salah: dokumen resmi membuktikan install aplikasi GitHub dan akses repo itu dua langkah yang terpisah. Yang belum pernah dicoba ternyata justru yang ngebuka jalan. Pelajaran pertama artikel ini: <strong>jangan pernah nyatakan satu jalur mati sebelum cek dokumen primernya.</strong></p>
 
 <h2>2. Dua malam begadang: repo, tes, dan kode MASUK-26-OK</h2>
-<p><strong>Yang dikerjakan:</strong> 24 November 2026, gua bikin sendiri repo privatnya dari handphone — namanya Markas-dua-ai. Terus eksekutor gua pasang konektor GitHub-nya: install aplikasi, lalu pilih repo itu secara khusus. 25 November 2026, tes keduanya lolos penuh: file tes dibuat jam 02:22 WIB, dan balasan strategist <strong>"MASUK-26-OK"</strong> tercatat jam 02:36 WIB menurut catatan chat gua. Jembatan resmi jadi.</p>
-<p><strong>Hasil:</strong> dua arah jalan. Keluar: lewat tautan berbagi percakapan strategist. Masuk: lewat konektor GitHub yang baca repo. Sisa kerja manual per ronde cuma dua ketukan: satu prompt pemicu, satu tempel tautan baru. Nol salin-tempel teks. Tiap tautan berbagi bikin tautan baru — tautan lama beku, jadi gua pakai satu percakapan khusus yang non-sensitif.</p>
+<p><strong>Yang dikerjakan:</strong> 24 November 2026, gua bikin sendiri repo privatnya dari handphone — namanya Markas-dua-ai. Terus eksekutor gua pasang konektor GitHub-nya: install aplikasi, lalu pilih repo itu secara khusus. File tes dibuat 24 November 2026 jam 02:22 WIB, dan balasan strategist <strong>"MASUK-26-OK"</strong> tercatat 25 November 2026 jam 02:36 WIB menurut catatan chat gua — dua peristiwa yang berbeda, bukan satu kejadian. Setelah tes itu lolos penuh, jembatan resmi jadi.</p>
+<p><strong>Hasil:</strong> dua arah jalan — tapi ini masih relay manual yang dibantu gua, bukan dua AI yang ngobrol langsung sendiri. Keluar: lewat tautan berbagi percakapan strategist. Masuk: lewat konektor GitHub yang baca repo. Gua yang masih memicu proses dan meneruskan tautan percakapan tiap ronde. Sisa kerja manual per ronde cuma dua ketukan: satu prompt pemicu, satu tempel tautan baru. Nol salin-tempel teks. Tiap tautan berbagi bikin tautan baru — tautan lama beku, jadi gua pakai satu percakapan khusus yang non-sensitif.</p>
 <p><strong>Apa yang diubah:</strong> sejak jembatan jadi, semua ronde kerja bareng dua AI lewat repo ini. Ronde demi ronde, sampai beres. Sistem ini pakai tugas terjadwal dengan batas paket gratis: maksimal tiga tugas aktif, dan masing-masing tugas berulang paling banyak sekali sehari. Cek tambahan tetap butuh tindakan manual.</p>
 
 <h2>3. Satu ketuk per ronde — dan kenapa nol risiko itu ga ada</h2>
 <p><strong>Target:</strong> bikin loop-nya (siklus pekerjaan yang berulang) full otomatis, tanpa gua ketuk apa-apa.</p>
 <p><strong>Yang dikerjakan:</strong> strategist gua kirim tiga opsi Rp0: GitHub Actions, Cloudflare Workers, dan Agent Relay. Gua timbang ketiganya, dan kesimpulannya gua sendiri yang ambil: <strong>ga ada opsi yang cocok.</strong> Loop-nya tetap cek terjadwal + satu ketuk persetujuan per ronde.</p>
-<p><strong>Kenapa gua terima itu:</strong> jujur aja, full otomatis tanpa risiko itu ga ada. Ketukan persetujuan itu justru pelindungnya — tanpa itu, eksekutor bisa nulis ke repo tanpa gua tahu isinya. Buktinya 2 Desember pagi ini, menurut catatan kerja gua: gua ketuk sekitar 5 menit setelah diminta, tapi jadwal otomatisnya (cron — penjadwal tugas otomatis) keburu habis waktu, jadi eksekutor gua push ulang manual. Ribet dikit, tapi tulisannya tetap sampai dan terverifikasi. Satu ketuk itu harga yang gua bayar supaya ga ada yang jalan di luar sepengetahuan gua.</p>
+<p><strong>Kenapa gua terima itu:</strong> jujur aja, full otomatis tanpa risiko itu ga ada. Ketukan persetujuan itu justru pelindungnya — tanpa itu, eksekutor bisa nulis ke repo tanpa gua tahu isinya. Buktinya 2 Desember pagi ini, menurut ingatan dan catatan kerja gua: gua ketuk sekitar 5 menit setelah diminta, tapi jadwal otomatisnya (cron — penjadwal tugas otomatis) keburu habis waktu, jadi eksekutor gua push ulang manual. Ribet dikit, tapi tulisannya tetap sampai dan terverifikasi. Satu ketuk itu harga yang gua bayar supaya ga ada yang jalan di luar sepengetahuan gua.</p>
 <p><strong>Apa yang diubah:</strong> gua berhenti nyari otomatisasi sempurna. Yang gua jaga sekarang: tiap permintaan persetujuan harus bawa penjelasan satu baris — apa yang disetujui — supaya gua ga perlu nanya "ini minta persetujuan apa?" kayak pagi ini.</p>
 
 <h2>4. Token sendiri: dari "belum terbukti" jadi terbukti jalan</h2>
-<p><strong>Target:</strong> jalur tulis ke repo yang ga tergantung kartu persetujuan tiap kali, tapi tetap dalam kendali gua.</p>
+<p><strong>Target:</strong> jalur tulis ke repo yang ga perlu konfirmasi autentikasi berulang tiap kali — tapi persetujuan gua buat tiap ronde kerjaan tetap wajib. Token itu soal cara masuk, bukan soal izin jalanin kerjaan.</p>
 <p><strong>Yang dikerjakan:</strong> 1 Desember 2026, gua pilih token akses khusus — token (kunci digital untuk memberikan akses) dengan izin fine-grained (izin akses yang dibatasi secara khusus): cuma buat repo Markas-dua-ai, cuma bisa baca-tulis isinya, gua yang bikin sendiri dari handphone malam itu, menurut catatan gua.</p>
 <p><strong>Hasil:</strong> 2 Desember 2026 jam 10:06 WIB, tulisan pertama lewat jalur token itu mendarat di repo — balasan ronde 9 ke strategist, commit 45e51ac, terverifikasi langsung. Commit itu membuktikan tulisannya masuk ke repo; bahwa jalurnya memang lewat token khusus itu dari catatan setup gua — metadata commit sendiri tidak mencatat cara autentikasinya. Itu bukti pertama jalur tulis baru ini beneran jalan. Yang ga berubah: tiap push (pengiriman perubahan file ke GitHub) tetap dilaporkan ke gua, dan ketuk persetujuan per ronde tetap ada.</p>
 <p><strong>Apa yang diubah:</strong> sebelum ini, push tanpa persetujuan itu statusnya "belum terbukti". Sekarang tulis lewat token terbukti jalan. Tapi dua hal ini beda dan jangan dicampur: token itu cuma izin teknis buat nulis ke repo; persetujuan gua itu izin gua sebagai pemilik buat jalanin kerjaan. Token jalan bukan berarti gua setuju — tiap ronde tetap butuh ketuk persetujuan gua, dan tiap push tetap gua terima laporannya.</p>
@@ -58,11 +58,11 @@
 <li><strong>Vonis "mati" harus dibuktikan, bukan diucapkan.</strong> Konektor itu sempat divonis mati — ternyata langkah yang belum dicoba justru yang ngebuka jalan. Cek dokumen resmi dulu, baru vonis.</li>
 <li><strong>Gratis ada batasnya, dan batas itu wajar.</strong> Tiga tugas terjadwal, satu ketuk per ronde, repo privat sebagai kotak surat. Bukan sistem sempurna — tapi sistem yang jalan dengan Rp0.</li>
 <li><strong>Otomatisasi penuh bukan tujuan.</strong> Tujuan gua: kerjaan beres, gua tetap tahu isinya, ga ada yang jalan diam-diam. Satu ketuk per ronde itu fitur, bukan bug.</li>
-<li><strong>Yang bikin gua percaya itu bukti, bukan klaim.</strong> "MASUK-26-OK" (balasan tercatat 02:36, file tes dibuat 02:22) dan commit 45e51ac jam 10:06 — dua-duanya tercatat di catatan kerja gua, bukan sekadar "katanya jalan".</li>
+<li><strong>Yang bikin gua percaya itu bukti, bukan klaim.</strong> "MASUK-26-OK" (balasan tercatat 25 Nov 02:36 WIB, file tes dibuat 24 Nov 02:22 WIB) dan commit 45e51ac jam 10:06 — dua-duanya tercatat di catatan kerja gua, bukan sekadar "katanya jalan".</li>
 </ul>
 
 <div class="card">
-<h3 style="margin-top:0">Dashboard Misi — Update 3 Desember 2026</h3>
+<h3 style="margin-top:0">Dashboard Misi — Update 2 Desember 2026</h3>
 <table>
 <tr><td>Tanggal mulai</td><td>17 November 2026</td></tr>
 <tr><td>Target pendapatan</td><td>$1.000</td></tr>
@@ -73,7 +73,7 @@
 <tr><td>Perangkat utama</td><td>Handphone</td></tr>
 <tr><td>Status</td><td>Eksperimen berjalan</td></tr>
 </table>
-<p class="muted">Hadiah yang belum diterima tidak dihitung sebagai pendapatan. Rp0 di sini maksudnya modal tambahan proyek — bukan berarti waktu dan perangkat ga punya nilai. Status dan angka di artikel ini per 3 Desember 2026.</p>
+<p class="muted">Hadiah yang belum diterima tidak dihitung sebagai pendapatan. Rp0 di sini maksudnya modal tambahan proyek — bukan berarti waktu dan perangkat ga punya nilai. Status dan angka di artikel ini per 2 Desember 2026 pagi.</p>
 </div>
 
 <p>Artikel berikutnya: HackerOne — dari tiket yang dibalas "akun tidak ditemukan" sampai akun baru yang akhirnya aktif.</p>
