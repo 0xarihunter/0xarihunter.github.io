@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T09:55:00+07:00",
+  "purpose": "Sidik jari SHA-256 semua file bukti artikel 3 ronde 6. Verifikasi ulang: hitung sha256 tiap file dan bandingkan dengan nilai di sini. File bertanda local-only tidak ada di repo.",
+  "files": [
+    {
+      "filename": "README.md",
+      "sha256": "48f2860c40edc2d2790f9f0902f794b84a2b37e04e2324f74e82e5227bf6fffa",
+      "size_bytes": 2111,
+      "location": "repo",
+      "note": "Catatan sumber, waktu ambil, dan batas verifikasi."
+    },
+    {
+      "filename": "food-picture-01-result-20261204.json",
+      "sha256": "3d97c6edbf972d521e98c922da49caa120fd1be677b7353b88b229efd6079df2",
+      "size_bytes": 2515264,
+      "location": "repo",
+      "note": "Hasil lengkap food-picture-01 (pengambilan 4 Des 2026 08:58 WIB)."
+    },
+    {
+      "filename": "tiny-stack-vm-01-result-20261204-summary.json",
+      "sha256": "127d0079b05d1cdc71fa5660bf119856ccbb044b99079671809123d916ee7dfe",
+      "size_bytes": 3073,
+      "location": "repo",
+      "note": "Bukti ringkas tiny-stack-vm-01 (pengambilan 4 Des 2026 08:58 WIB)."
+    },
+    {
+      "filename": "food-picture-01-result.json",
+      "sha256": "783e4ee9f0badc6f3c702983d07708fb8cb4e12f8f6af5076db70214bdcc36e4",
+      "size_bytes": 2515264,
+      "location": "local-only",
+      "note": "Pengambilan pertama 3 Des 2026 19:43 WIB."
+    },
+    {
+      "filename": "tiny-stack-vm-01-result-20261204.json",
+      "sha256": "4f2c9383e48f362616d7a840b6184f686046ad70a7667bb05c28da119da6fda3",
+      "size_bytes": 7734154,
+      "location": "local-only",
+      "note": "Arsip mentah lengkap tiny-stack-vm-01. TIDAK masuk repo karena push konektor ditolak HTTP 413 (badan request terlalu besar). Tersimpan lokal tanpa diubah."
+    },
+    {
+      "filename": "tiny-stack-vm-01-result.json",
+      "sha256": "348a86d4388cf61f20d741f2a260a4485586b2a0ab7cfd8d7eca308abb52b056",
+      "size_bytes": 7734154,
+      "location": "local-only",
+      "note": "Pengambilan pertama 3 Des 2026 19:43 WIB."
+    }
+  ]
+}

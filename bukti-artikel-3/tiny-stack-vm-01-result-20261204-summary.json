@@ -1,0 +1,100 @@
+{
+  "competition": "tiny-stack-vm-01-run-20261122",
+  "endpoint": "https://make.fun/api/competitions/tiny-stack-vm-01-run-20261122/result",
+  "retrieved_at": "2026-12-04T08:58:00+07:00",
+  "first_retrieved_at": "2026-12-03T19:43:00+07:00",
+  "document_phase": "final",
+  "in_force": "posted",
+  "entry": {
+    "submission_id": "01a201fa-a5a4-7524-bef0-dc234e303131",
+    "claimant": "2vhj2jTZhvUU2ztWtTCZTsaNdVwbrr5iUE4tttGaasME",
+    "place": 12652,
+    "amount_base_units": "0"
+  },
+  "winner_leaves": [
+    {
+      "index": 0,
+      "claimant": "BvXrphWMQpXGnXMQ7FriythQQ2uwTfoESB88L8WjKB5W",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a2018a-3d32-7061-bbd8-1dcd30545b6b"
+      ]
+    },
+    {
+      "index": 1,
+      "claimant": "YW79Qqwek63Len7mREy8UVHrB8CZEbyzMGWeBd6NWcf",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a20196-21d2-76b0-a0fc-afbb2e1cb822"
+      ]
+    },
+    {
+      "index": 2,
+      "claimant": "BxHFjsE6YufPDvALVzW5FP5rkrvWG46UU3pZpS5Tijay",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a2019d-c202-729b-8ecf-a4c4bf350ca1"
+      ]
+    },
+    {
+      "index": 3,
+      "claimant": "86V8X8JAnpjGwVXV1GKJTYCcP23zqT3LAeXS8cXTACJ",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201a0-29e5-768b-a85f-cdf900b15a1e"
+      ]
+    },
+    {
+      "index": 4,
+      "claimant": "81mPpVFMMQXrsfRBRMC11gLNdcYeDDW8c9q9F1jLVsCc",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201a8-f8cb-7021-8b5d-e8182216ebf4"
+      ]
+    },
+    {
+      "index": 5,
+      "claimant": "Bm9tiYP3sBWLHMmqVhwyKgswguZ78eqD7fzUGehU1v3g",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201ae-bd37-712a-9e0e-520c32fc52b7"
+      ]
+    },
+    {
+      "index": 6,
+      "claimant": "A86tS89KSwDRH3tjeyEyLgKA3JeXcrFXg81bGNkw3YLh",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201ae-de61-76cd-8a02-1a71263e18a4"
+      ]
+    },
+    {
+      "index": 7,
+      "claimant": "AMy6QGjzunEaHuktNNLckc4dyUYybPFNdvDYznb1TGge",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201b9-7c83-7718-951f-ef50a2473747"
+      ]
+    },
+    {
+      "index": 8,
+      "claimant": "AX1J4UDGefTkf1hYNeya5drVgTUdNJgwcJpM2783Ee1d",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201bf-6fbd-74bf-a8e5-a9439770574d"
+      ]
+    },
+    {
+      "index": 9,
+      "claimant": "5htxBocFy4qjVYy8vM5SpERA6QXo5RFDLALuDoYkdLDe",
+      "amount": "10000000",
+      "payout_ids": [
+        "01a201bf-c987-75ae-bad9-f9982bb3f577"
+      ]
+    }
+  ],
+  "winner_leaves_note": "Field proof (hash Merkle) dihilangkan karena panjang; tidak relevan untuk pencocokan identitas.",
+  "raw_archive_sha256": "4f2c9383e48f362616d7a840b6184f686046ad70a7667bb05c28da119da6fda3",
+  "raw_archive_size_bytes": 7734154,
+  "note": "Arsip mentah lengkap (7,7 MB) belum masuk repo karena push konektor ditolak HTTP 413 (badan request terlalu besar). Arsip mentah tetap tersimpan lokal tanpa diubah; sidik jari SHA-256 di atas. File ini berisi bukti ringkas yang sudah diperiksa (audit ronde 6, GO COMMIT 9,5/10)."
+}

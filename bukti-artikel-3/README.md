@@ -1,8 +1,10 @@
 # Arsip bukti — Artikel 3 "Jembatan Dua AI" (ronde 6)
 
 ## File
-- `tiny-stack-vm-01-result-20261204.json` — hasil tiny-stack-vm-01-run-20261122
-- `food-picture-01-result-20261204.json` — hasil food-picture-01
+- `tiny-stack-vm-01-result-20261204-summary.json` — bukti ringkas tiny-stack-vm-01-run-20261122 (endpoint, waktu ambil, entri, 10 winner leaves, sha256 arsip mentah).
+- `food-picture-01-result-20261204.json` — hasil lengkap food-picture-01.
+- `checksum-manifest.json` — sidik jari SHA-256 semua file bukti (termasuk arsip mentah yang hanya tersimpan lokal).
+- Arsip mentah tiny-stack-vm-01 (`tiny-stack-vm-01-result-20261204.json`, 7,7 MB, sha256 `4f2c9383e48f362616d7a840b6184f686046ad70a7667bb05c28da119da6fda3`) TIDAK ada di repo — push konektor ditolak HTTP 413 (badan request terlalu besar). Arsip mentah tetap tersimpan lokal tanpa diubah; sidik jarinya tercatat di file ringkas dan di manifest.
 
 ## Sumber
 - https://make.fun/api/competitions/tiny-stack-vm-01-run-20261122/result
